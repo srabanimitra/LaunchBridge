@@ -3,7 +3,6 @@
 
 **Connecting Fresh Graduates with Startups Through Real-World Projects**
 
-LaunchBridge is a backend-focused proof of concept developed for the **Credosis Internship Program — Phase 02 (From Idea to Demo)**.
 
 The project addresses a common challenge faced by fresh graduates: companies often expect practical experience, while graduates struggle to find opportunities to gain that experience.
 
